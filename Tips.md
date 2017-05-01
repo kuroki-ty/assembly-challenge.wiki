@@ -24,7 +24,7 @@
 
 ## ラベル指定
 - ラベルは処理の前に付ける。そうすることでjmpでラベルの位置に飛ぶことができる
-```
+```c
 asm volatile (
     "loop: \t\n"
       "mov (%[array], %[i], 4), %[tmp] \t\n"  // array[i]の値をtmpに格納  arrayの先頭ptr+(i*4byte)の値 → tmp
