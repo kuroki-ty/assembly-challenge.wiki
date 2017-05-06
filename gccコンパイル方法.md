@@ -1,3 +1,5 @@
+gccだとx86。ARMでやるにはiphone繋げてxcodeコンパイル。cocos2d-xでやる。
+
 # 方法
 ```$ gcc -m32 -o hoge hoge.c```
 - m32: 32bit指定(-m64もある)
