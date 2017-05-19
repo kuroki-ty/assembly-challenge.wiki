@@ -21,3 +21,5 @@
   - http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0205ij/Chdcffdb.html
 - ラベル
   - http://www.ics.teikyo-u.ac.jp/wcasl/spec.html
+- ステータスレジスタ
+  - http://qiita.com/edo_m18/items/a7c747c5bed600dca977
