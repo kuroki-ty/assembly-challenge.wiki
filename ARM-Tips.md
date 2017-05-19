@@ -6,6 +6,16 @@
 - DC，DS，IN，OUT，EXIT及び機械語の命令につけられたラベルは、その領域又は命令語(マクロ命令のときは命令群)の先頭の語のアドレスを示す
 - START命令につけられたラベルは、別のプログラムの入口名として参照できる
 
+## LDR, STR命令
+- LDR, STRには[ポストインデックス](http://mix.kumikomi.net/index.php/%E3%83%9D%E3%82%B9%E3%83%88%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%89%E3%83%AC%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0)という使い方がある
+  - ```LDR r0, [r1], #1``` とすると、r1のメモリからr0レジスタにロードを行った後、r1にオフセット(`#1`)が加算されてr1に書き戻される
+  - http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0204ij/CIHGJHED.html
+
+## ステータスレジスタ
+- 命令コードの接尾に条件をつけると、その条件に満たない場合は実行されない
+  - SUBEQとかをやろうと思ったが、できなかった
+  - http://qiita.com/edo_m18/items/a7c747c5bed600dca977
+
 ## リファレンス
 - 本家本元
   - http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0205ij/Chdcffdb.html
