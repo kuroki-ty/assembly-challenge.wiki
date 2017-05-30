@@ -28,6 +28,10 @@
 ## エンディアン変換とは
 - [エンディアン変換とは？](http://decomo.info/wiki/programming/%E3%83%90%E3%82%A4%E3%83%88%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AE%E5%A4%89%E6%8F%9B_%E3%83%90%E3%82%A4%E3%83%88%E3%82%B9%E3%83%AF%E3%83%83%E3%83%97)
 
+## フレキシブル第2オペランドについて
+- [フレキシブル第2オペランド](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0204ij/Cihbeage.html)
+  - Operand2 と表記されている部分は定数を入れることもできるが、レジスタに格納されたビットパターンをシフトまたはロテートさせることもできる
+
 ## リファレンス
 - 本家本元
   - http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0205ij/Chdcffdb.html
